@@ -1,0 +1,6 @@
+{
+  "name": "LeetPrep — Company-Wise Coding Interview Tracker",
+  "description": "Practice company-wise LeetCode coding interview questions dynamically synced from GitHub with progress tracking, filtering, bookmarks, and study notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
